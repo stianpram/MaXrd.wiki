@@ -1,0 +1,1 @@
+Core crystallographic data can be read from `cif` files and will persist in the local `$UserBaseDirectory`, with convenient access through `$CrystalData`.
