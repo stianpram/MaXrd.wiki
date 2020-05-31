@@ -1,6 +1,6 @@
 Welcome to the _MaXrd_ wiki!
 
-These pages are intended to give you a quick idea of what this package can be used for.
+The intention of this page is to give a quick idea of what the package can be used for.
 Listed below are the names of functions included in the latest release, organized by topic.
 For the actual API details, please see the documentation pages within the package.
 
