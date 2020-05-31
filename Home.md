@@ -1,4 +1,35 @@
-Welcome to the *MaXrd* wiki!
+Welcome to the _MaXrd_ wiki!
 
-These pages are intended to show some quick examples of what the package can be used for.
-For the API details, please see to the documentation pages within the package.
+These pages are intended to give you a quick idea of what this package can be used for.
+Listed below are the names of functions included in the latest release, organized by topic.
+For the actual API details, please see the documentation pages within the package.
+
+---
+
+#### Crystallographic core
+`$CrystalData` • `$LaueClasses` • `$PointGroups` • `$SpaceGroups` • `$TransformationMatrices`
+
+#### Crystal simulation tools
+`ConstructDomains` • `CrystalPlot` • `DistortStructure` • `DomainPlot` • `EmbedStructure` • `ExpandCrystal` • `ExportCrystalData` • `ImportCrystalData` • `SimulateDiffractionPattern` • `SynthesiseStructure`
+
+#### Extracting data
+`GetAtomicScatteringFactors` • `GetCrystalMetric` • `GetElements` • `GetLatticeParameters` • `GetLaueClass` • `GetScatteringCrossSections` • `GetSymmetryData` • `GetSymmetryOperations`
+
+#### Calculations
+`AttenuationCoefficient` • `BraggAngle` • `CrystalDensity` • `CrystalFormulaUnits` • `EquivalentIsotropicADP` • `InterplanarSpacing` • `StructureFactor`
+
+`ReciprocalSpaceSimulation` • `StructureFactorTable`
+
+#### Symmetry-related operations
+`MergeSymmetryEquivalentReflections` • `ReflectionList` • `SymmetryEquivalentPositions` • `SymmetryEquivalentReflections` • `SymmetryEquivalentReflectionsQ` • `SystematicAbsentQ` • `ToStandardSetting` • `UnitCellTransformation`
+
+#### Dynamical diffraction theory
+`DarwinWidth` • `ExtinctionLength`
+
+#### Developer tools and formatting
+`$GroupSymbolRedirect` • `$PeriodicTable` • `$MaXrdChangelog` • `$MaXrdFunctions` • `$MaXrdPath` • `$MaXrdVersion`
+
+`InputCheck` • `RelatedFunctionsGraph` • `ResetCrystalData`
+
+`MillerNotationToList` • `MillerNotationToString`
+
