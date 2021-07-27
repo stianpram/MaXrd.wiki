@@ -6,6 +6,7 @@ For the actual API details, please see the documentation pages within the packag
 
 ---
 
+
 #### Crystallographic core
 `$CrystalData` • `$LaueClasses` • `$PointGroups` • `$SpaceGroups` • `$TransformationMatrices`
 
@@ -13,7 +14,9 @@ For the actual API details, please see the documentation pages within the packag
 `ConstructDomains` • `CrystalPlot` • `DistortStructure` • `DomainPlot` • `EmbedStructure` • `ExpandCrystal` • `ExportCrystalData` • `ImportCrystalData` • `SimulateDiffractionPattern` • `SynthesiseStructure`
 
 #### Extracting data
-`GetAtomicScatteringFactors` • `GetCrystalMetric` • `GetElements` • `GetLatticeParameters` • `GetLaueClass` • `GetScatteringCrossSections` • `GetSymmetryData` • `GetSymmetryOperations`
+`GetAtomCoordinates` • `GetAtomicScatteringFactors` • `GetCrystalMetric` • `GetElements` • `GetLatticeParameters` • `GetLaueClass` • `GetScatteringCrossSections` • `GetSymmetryData` • `GetSymmetryOperations`
+
+`FindPixelClusters` • `ReciprocalImageCheck`
 
 #### Calculations
 `AttenuationCoefficient` • `BraggAngle` • `CrystalDensity` • `CrystalFormulaUnits` • `EquivalentIsotropicADP` • `InterplanarSpacing` • `StructureFactor`
@@ -32,4 +35,3 @@ For the actual API details, please see the documentation pages within the packag
 `InputCheck` • `RelatedFunctionsGraph` • `ResetCrystalData`
 
 `MillerNotationToList` • `MillerNotationToString`
-
